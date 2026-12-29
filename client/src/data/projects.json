@@ -29,7 +29,7 @@
     "id": 4,
     "title": "Javascript powered Shopify style backend Dashboard",
     "description": "An e-commerce dashboard with order management, auth, and inventory management.",
-    "thumbnail": "/assets/project2.png",
+    "thumbnail": "https://pub-f1b005fa8b8d40d390923f38752ae035.r2.dev/Screenshot%20(946).png",
     "tech": ["Medusa.js", "Dashboard","Javascript"],
     "live": "https://happyhangs-backend.onrender.com/app/login",
     "repo": "https://github.com/happy-pixel88/happyhangs-backend"
