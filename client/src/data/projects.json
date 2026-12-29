@@ -27,12 +27,12 @@
   },
   {
     "id": 4,
-    "title": "SaaS Analytics Dashboard",
-    "description": "An analytics dashboard with charts, auth, and role management.",
+    "title": "Javascript powered Shopify style backend Dashboard",
+    "description": "An e-commerce dashboard with order management, auth, and inventory management.",
     "thumbnail": "/assets/project2.png",
-    "tech": ["SaaS", "Dashboard","Javascript"],
-    "live": "https://vendorvault-8cbi.onrender.com",
-    "repo": "https://github.com/matsystems07/VendorVault"
+    "tech": ["Medusa.js", "Dashboard","Javascript"],
+    "live": "https://happyhangs-backend.onrender.com/app/login",
+    "repo": "https://github.com/happy-pixel88/happyhangs-backend"
   },
   {
     "id": 5,
