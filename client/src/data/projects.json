@@ -43,4 +43,14 @@
     "live": "https://movie-recommendation-system-ul6f.onrender.com",
     "repo": "https://github.com/matsystems07/movie-recommendation-system"
   }
+ {
+    "id": 6,
+    "title": "Repo Pilot",
+    "description": "Building project roadmaps, readmes, initial code and scafolding alongwith pushing them to github.",
+    "thumbnail": "https://pub-f1b005fa8b8d40d390923f38752ae035.r2.dev/Screenshot%20(970).png",
+    "tech": ["Python", "Node.js", "React"],
+    "live": "https://repopilot-demo-4bcq.onrender.com/",
+    "repo": "https://github.com/matsystems07/repopilot-demo"
+  }
+    https://pub-f1b005fa8b8d40d390923f38752ae035.r2.dev/Screenshot%20(970).png
 ]
